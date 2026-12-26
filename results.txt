@@ -1,0 +1,26 @@
+test_A_coordinates (__main__.TestOOP.test_A_coordinates) ... ok
+test_A_two_points (__main__.TestOOP.test_A_two_points) ... ok
+test_B_distance (__main__.TestOOP.test_B_distance) ... ok
+test_B_move (__main__.TestOOP.test_B_move) ... ok
+test_C_independent_buttons (__main__.TestOOP.test_C_independent_buttons) ... ok
+test_D_middle_and_senior (__main__.TestOOP.test_D_middle_and_senior) ... ok
+test_D_promotion_history (__main__.TestOOP.test_D_promotion_history) ... ok
+test_E_diagonals (__main__.TestOOP.test_E_diagonals) ... ok
+test_E_rounding (__main__.TestOOP.test_E_rounding) ... ok
+test_F_position (__main__.TestOOP.test_F_position) ... ok
+test_F_resize (__main__.TestOOP.test_F_resize) ... ok
+test_G_examples (__main__.TestOOP.test_G_examples) ... ok
+test_G_fractional_scale (__main__.TestOOP.test_G_fractional_scale) ... ok
+test_G_no_drift (__main__.TestOOP.test_G_no_drift) ... ok
+test_G_resize_then_scale (__main__.TestOOP.test_G_resize_then_scale) ... ok
+test_G_shifted_center (__main__.TestOOP.test_G_shifted_center) ... ok
+test_H_initial_board (__main__.TestOOP.test_H_initial_board) ... ok
+test_H_moves (__main__.TestOOP.test_H_moves) ... ok
+test_I_J_interleaved (__main__.TestOOP.test_I_J_interleaved) ... ok
+test_I_fifo (__main__.TestOOP.test_I_fifo) ... ok
+test_J_lifo (__main__.TestOOP.test_J_lifo) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.001s
+
+OK
